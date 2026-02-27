@@ -5,5 +5,7 @@ Cada día habrá una palabra por descubrir sobre un tema de interés, en el cual
 
 Integrantes:
 Fabricio Nieves
+
 Francisco Santana
+
 Emmanuel Gutierrez
